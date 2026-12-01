@@ -249,6 +249,17 @@ a:focus-visible,button:focus-visible{
   color: #bcaebf;
 }
 
+.video{
+  width:100%;
+  height:auto;
+  margin-top:1.4rem;
+  aspect-ratio:16/9;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:1rem;
+  color: var(--Dark-grey)
+}
 
 /* Sign-up form */
 .signup {
@@ -435,19 +446,6 @@ a:focus-visible,button:focus-visible{
   stroke-width:1;
   transform-origin:50% 45%;
   animation:flap ease-in-out infinite alternate
-}
-
-/* trailer: fills the width of the screen and keeps a 16:9 shape */
-.video{
-  width:100%;
-  height:auto;
-  margin-top:1.4rem;
-  aspect-ratio:16/9;
-  display:grid;
-  place-items:center;
-  text-align:center;
-  padding:1rem;
-  color: var(--Dark-grey)
 }
 
 @keyframes cross{
