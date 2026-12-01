@@ -8,49 +8,142 @@
     </head>
     <body id="body">
         <div class="page-wrapper">
-            <main>
+            <main class="content">
                 <section class="hero">
                     <div class="wrap">
-                        <p class="pre">KE6 Vangaurd x COVN presents</p>
+                        <p class="pre">KE6 Vanguard x COVN presents</p>
                         <h1>GRIMFEST</h1>
                         <div class="btns">
                             <a class="btn fill" href="#trailer">Watch the trailer</a>
-                            <a class="btn" href="#teams">Enter your team</a>
+                            <a class="btn" href="#signup">Enter your team</a>
                         </div>
                     </div>
                 </section>
                 
-                <section id="about" class="content">
+                <section id="about">
                     <div class="wrap">
                         <div class="about">
-                            <h1>Content</h1>
+                            <h2>What is GRIMFEST?</h2>
+                            <p class="lead">GRIMFEST is a horror-themed gaming tournament run by KE6 Vanguard and COVN. It exists to raise the profile of horror games and to help more teams form around them.</p>
+
                             <div class="about-content">
-                                <p>Grimfest is a horror-themed gaming tournament run by KE6 Vangaurd and COVN.</p>
-                                <p>Not interested in competitive gaming? We've got you covered!</p>
-                                <iframe id="giphy" src="lib/Images/Zombie2.gif" width="480" height="480" frameBorder="0"></iframe>
+                                <div class="about-text">
+                                    <h3>Not interested in competitive gaming?</h3>
+                                    <p>We've got you covered! We have also included game with where you can have fun alone or with friends.</p>
+                                    <p>Feel free to play a game of your choosing or watch people play live! </p>
+                                </div>
+                                <img id="giphy" src="lib/Images/Zombie2.gif" alt="A pixel-art zombie shuffling forward" width="128" height="128">
                             </div>
+
+                            <aside class="warning" aria-label="Content warning">
+                                <strong>Content warning</strong>
+                                <p>GRIMFEST features horror themes, including dark imagery, loud sound and flickering light effects. Viewer discretion is advised.</p>
+                            </aside>
                         </div>
                     </div>
                 </section>
-
+                
                 <section id="trailer">
                     <div class="wrap">
                         <h2>The trailer</h2>
                         <p>Check out the game drop trailer!</p>
-                        <iframe class="video" src="https://youtu.be/oii-GB8LIb8" title="Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <iframe class="video" src="./lib/Images/Video Project.mp4" title="Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </div>
                 </section>
-            </main>
-            <section id="teams" class="content">
+                    <section id="teams" class="content">
+                        <div class="wrap">
+                            <h2>Time and location</h2>
+                            <dl class="details">
+                                <div class="detail">
+                                    <dt>Date</dt>
+                                    <dd id="date"><time datetime="2027-10-13">13 October 2027</time><span class="note">Wednesday</span></dd>
+                                </div>
+                                <div class="detail">
+                                    <dt>Time</dt>
+                                    <dd id="time">10:30-12:20</dd>
+                                </div>
+                                <div class="detail">
+                                    <dt>Location</dt>
+                                    <dd id="location">W Block 1.09</dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </section>
+
+            <section id="signup" class="content">
                 <div class="wrap">
-                    <h2>Are You Brave enough</h2>
-                    <div class="idk">
-                        <p id="time">Time: TBA</p>
-                        <p id="date">Date: TBA</p>
+                    <h2>Enter GRIMFEST</h2>
+                    <p class="lead">Sign up as a team or on your own, and pick the game you want to play. Final games are still being confirmed.</p>
+
+                    <form id="signup-form" class="signup" action="#signup" method="get" novalidate>
+                        <fieldset>
+                            <legend>How are you entering?</legend>
+                            <div class="choices">
+                                <label class="choice"><input type="radio" name="entry" value="Team" checked> Team</label>
+                                <label class="choice"><input type="radio" name="entry" value="Solo"> Solo player</label>
+                            </div>
+                        </fieldset>
+
+                        <div class="field" id="team-field">
+                            <label for="team-name">Team name</label>
+                            <input id="team-name" name="team" type="text" autocomplete="organization" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="player-name"><span class="for-team">Captain&rsquo;s name</span><span class="for-solo">Your name</span></label>
+                            <input id="player-name" name="name" type="text" autocomplete="name" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Contact email</label>
+                            <input id="email" name="email" type="email" autocomplete="email" required>
+                        </div>
+
+                        <fieldset>
+                            <legend>Where do you study?</legend>
+                            <div class="choices">
+                                <label class="choice"><input type="radio" name="where" value="College" checked> College</label>
+                                <label class="choice"><input type="radio" name="where" value="University"> University</label>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Choose your game</legend>
+                            <div class="choices">
+                                <label class="choice"><input type="radio" name="game" value="Dead by Daylight" required> Dead by Daylight</label>
+                                <label class="choice"><input type="radio" name="game" value="Phasmophobia"> Phasmophobia</label>
+                                <label class="choice"><input type="radio" name="game" value="Left 4 Dead 2"> Left 4 Dead 2</label>
+                                <label class="choice"><input type="radio" name="game" value="Shift at Midnight"> Shift at Midnight</label>
+                                <label class="choice"><input type="radio" name="game" value="Hunt: Showdown 1896"> Hunt: Showdown 1896</label>
+                                <label class="choice"><input type="radio" name="game" value="Lethal Company / Escape the Backrooms"> Lethal Company / Escape the Backrooms</label>
+                            </div>
+                        </fieldset>
+
+                        <label class="consent"><input type="checkbox" id="consent" required> I understand my details will only be used to organise my GRIMFEST entry.</label>
+
+                        <button class="btn fill" type="submit">Send my entry</button>
+                        <p id="form-status" class="status" role="status" aria-live="polite"></p>
+                        <noscript><p class="status error">Please turn on JavaScript to send your entry.</p></noscript>
+                    </form>
+
+                    <div id="form-result" class="result" role="status" tabindex="-1" hidden>
+                        <h3>Your entry is ready</h3>
+                        <p id="result-intro"></p>
+                        <ol>
+                            <li>Your email app should open with your entry already written.</li>
+                            <li>Press <strong>Send</strong> in that email. Your entry only counts once the email is sent.</li>
+                        </ol>
+                        <p>Nothing opened? Email <a id="result-mail" href="#"></a> with these details:</p>
+                        <pre id="result-details"></pre>
+                        <div class="result-actions">
+                            <button type="button" class="btn" id="copy-details">Copy details</button>
+                            <button type="button" class="btn" id="edit-entry">Edit my entry</button>
+                        </div>
                     </div>
-                    <p id="location">Location: TBA</p>
                 </div>
             </section>
+            </main>
+
             <footer class="footer">
                 <div class="wrap">
                     <p>Our production <a href="./process.html">Process</a></p>
