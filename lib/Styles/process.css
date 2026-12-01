@@ -27,6 +27,18 @@ section {
   padding:var(--spacing-xxl) var(--spacing-lg);
 }
 
+
+section section {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* the page title */
+main.content > h1 {
+  font-size: clamp(2rem, 8vw, 3rem);
+  padding: var(--spacing-lg) var(--spacing-lg) 0;
+}
+
 h2 {
   font-size:2.4rem;
   margin:0 0 .3em;
@@ -52,7 +64,8 @@ h4 {
 .role-cards {
   display: grid;
   gap: 1.6rem 1.4rem;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  /* min(200px,100%) lets one card fill a narrow phone screen instead of overflowing */
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
   margin-top: var(--spacing-sm);
 }
 
@@ -60,22 +73,32 @@ h4 {
   margin: 0;
   background-color: var(--surface);
   padding: var(--spacing-md);
-  border-radius: var(--border-radius);
+  border-radius: var(--border-radius-md);
   text-align: center;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.pic, .pic img {
-  width: 100px;
-  height: 100px;
-  aspect-ratio: 1/1;
-  border-radius: 50%;
-  object-fit: cover;
-  margin-bottom: var(--spacing-sm);
-  border: 3px solid var(--muted);
-  transition: border-color 0.3s ease;
+.pic {
+  position:relative;
+  aspect-ratio:4/3;
+  display:grid;
+  place-items:center;
+  border:1px solid var(--line);
+  background:radial-gradient(circle at 50% 40%,rgba(163,16,26,.38),#120a12 72%);
+  box-shadow:inset 0 0 40px rgba(0,0,0,.7);
+  transition:border-color .2s;
+  margin: 0 auto var(--spacing-sm);
 }
-.role:hover .pic {
+
+.pic .pic {
+  position:absolute;
+  left:.6rem;
+  bottom:.4rem;
+  font:.7rem "Special Elite","Courier New",monospace;
+  color:var(--muted)
+}
+
+.role:hover .pic img {
   border-color:var(--accent)
 }
 
@@ -90,8 +113,9 @@ h4 {
   font-size:.97rem;
   color:var(--muted)
 }
-/* factors section */
-.factors-container {
+/* factors section (the HTML uses .factor-container, so both spellings are styled) */
+.factors-container,
+.factor-container {
   display: flex;
   flex-direction: column;
   gap: var(--spacing-xxl);
@@ -126,6 +150,10 @@ h4 {
   gap: var(--spacing-lg);
   max-width: 1200px;
   margin: 0 auto;
+}
+
+.step {
+  width: 100%;
 }
 
 
@@ -173,3 +201,33 @@ h4 {
   75%{transform:translate(10%,-10%)}
   100%{transform:translate(-10%,-10%)}
 }*/
+
+/***** MOBILE *****/
+@media (max-width: 768px) {
+  section {
+    padding: var(--spacing-xl) var(--spacing-md);
+  }
+
+  main.content > h1 {
+    padding: var(--spacing-md) var(--spacing-md) 0;
+  }
+
+  h2 {
+    font-size: 1.9rem;
+  }
+
+  /* image and text stack in one column, text always first */
+  .factors {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .factors:nth-child(even) .factor-img {
+    order: 0;
+  }
+
+  .factor-container,
+  .factors-container {
+    gap: var(--spacing-xl);
+  }
+}
