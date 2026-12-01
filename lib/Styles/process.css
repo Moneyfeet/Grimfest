@@ -64,7 +64,6 @@ h4 {
 .role-cards {
   display: grid;
   gap: 1.6rem 1.4rem;
-  /* min(200px,100%) lets one card fill a narrow phone screen instead of overflowing */
   grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
   margin-top: var(--spacing-sm);
 }
