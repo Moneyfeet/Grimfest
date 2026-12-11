@@ -7,221 +7,322 @@
         <link rel="stylesheet" href="lib/Styles/process.css">
     </head>
     <body id="body">
-        <header class="header">
-            <h1 id="title">Grimfest</h1>
-            <nav>
-                <ul class="nav-links" id="nav-links">
-                    <li><a href="./index.html">Home</a></li>
-                </ul>
-            </nav>
-        </header>
+        <div class="page-wrapper">
+            <!-- Header -->
+            <header class="header">
+                <h1 id="title">Grimfest</h1>
+                <nav>
+                    <ul class="nav-links" id="nav-links">
+                        <li><a href="./index.html">Home</a></li>
+                    </ul>
+                </nav>
+            </header>
 
-        <main class="content">
-            <h1> Our Production Process</h1>
-            <section class="standard-process">
-                <section id="roles">
-                    <h2>Roles</h2>
-                    <h3> Management</h3>
-                    <div class="role-cards">
-                        <figure class="role">
-                            <figcaption>
-                                <picture class="pic">
-                                    <source srcset="lib/Images/Director.webp" type="image/webp">
-                                    <img src="lib/Images/Director.png" alt="Director">
-                                </picture>
-                                <h4>Director</h4>
-                                <p>Responsible for overseeing the entire production process, making key decisions, and ensuring the project stays on track.</p>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="role">
-                            <figcaption>
-                                <picture class="pic">
-                                    <source srcset="lib/Images/Director.webp" type="image/webp">
-                                    <img src="lib/Images/Director.png" alt="Producer">
-                                </picture>
-                                <h4>Producer</h4>
-                                <p>Responsible for managing the production process, coordinating resources, and ensuring the project is completed on time and within budget.</p>
-                            </figcaption>
-                        </figure>
-                        <figure class="role">
-                            <figcaption>
-                                <picture class="pic">
-                                    <source srcset="lib/Images/Director.webp" type="image/webp">
-                                    <img src="lib/Images/Director.png" alt="Director">
-                                </picture>
-                                <h4>Technical Director</h4>
-                                <p>Responsible for overseeing the technical aspects of the production, ensuring that all equipment is functioning correctly and that the technical standards are met.</p>
-                            </figcaption>
-                        </figure>
-                    </div>
-
-                    <h3> Technical</h3>
-                    <div class="role-cards">
-                        <figure class="role">
-                            <figcaption>
-                                <picture class="pic">
-                                    <source srcset="lib/Images/Director.webp" type="image/webp">
-                                    <img src="lib/Images/Director.png" alt="Director">
-                                </picture>
-                                <h4>Editor</h4>
-                                <p>Responsible for editing the footage, ensuring the final product meets the desired quality standards.</p>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="role">
-                            <figcaption>
-                                <picture class="pic">
-                                    <source srcset="lib/Images/Director.webp" type="image/webp">
-                                    <img src="lib/Images/Director.png" alt="Director">
-                                </picture>
-                                <h4>Camera operator</h4>
-                                <p>Responsible for operating the camera during filming, ensuring the shots are well-composed and technically sound.</p>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="role">
-                            <figcaption>
-                                <picture class="pic">
-                                    <source srcset="lib/Images/SoundEngineer.png" type="image/webp">
-                                    <img src="lib/Images/SoundEngineer.png" alt="Sound engineer">
-                                </picture>
-                                <h4>Sound engineer</h4>
-                                <p>Responsible for recording and mixing the audio, ensuring the sound quality is clear and balanced.</p>
-                            </figcaption>
-                        </figure>
-                    </div>
-                    
-                    <h3> Support</h3>
-                    <div class="role-cards">
-                        <figure class="role">
-                            <figcaption>
-                                <picture class="pic">
-                                    <source srcset="lib/Images/Director.webp" type="image/webp">
-                                    <img src="lib/Images/Director.png" alt="Director">
-                                </picture>
-                                <h4>Makeup Artist</h4>
-                                <p>Only needed for live events, they are responsible for applying makeup to actors so they look their best on camera.</p>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="role">
-                            <figcaption>
-                                <picture class="pic">
-                                    <source srcset="lib/Images/Director.webp" type="image/webp">
-                                    <img src="lib/Images/Director.png" alt="Director">
-                                </picture>
-                                <h4>Maintenance Crew</h4>
-                                <p>Responsible for maintaining and repairing equipment, ensuring everything is in good working condition.</p>
-                            </figcaption>
-                        </figure>
-
-                        <figure class="role">
-                            <figcaption>
-                                <picture class="pic">
-                                    <source srcset="lib/Images/Director.webp" type="image/webp">
-                                    <img src="lib/Images/Director.png" alt="Director">
-                                </picture>
-                                <h4>grip</h4>
-                                <p>Responsible for setting up and maintaining the lighting and camera equipment, ensuring it is safe and functional.</p>
-                            </figcaption>
-                        </figure>
-                    </div>
+            <main class="content">
+                <!-- table of content-->
+                <section class="table-content">
+                    <h2>Table of content</h2>
+                    <ul>
+                        <li>
+                            <a href="#sec1">Understanding the AV production</a>
+                            <ul>
+                                <li><a href="#roles">Roles</a></li>
+                                <li><a href="#process">The standard AV production process</a></li>
+                                <li><a href="#factors">Factors affecting the production process</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#sec2">How it was applied to Grmfest</a>
+                            <ul>
+                                <li><a href="#brief">Brief overview</a></li>
+                            </ul>
+                        </li>
+                    </ul>
                 </section>
+                <!-- l01 -->
+                <section id="sec1" class="standard-process">
+                    <h1>Understanding an AV Production</h1>
+                    <p>When making an AV production, all projects will go through the same process of pre-production, Shooting, Editing, Integration, Final mixing and mastering.
+                        Once the processes and the roles are understood, It must then be applied to the brief. 
+                    </p>
 
-                <section>
-                    <h2> The standard AV production process</h2>
-                    <div class="process">
-                        <div class="step">
-                            <h3>Pre-production</h3>
-                            <p>The process first starts with pre-production, where ideas and research are made. 
-                                As a foundation of a production, pre-production must create a storyboard and plan everything before doing any filming.
-                                A location is scouted, a script is written and competent actors and crew are hired. The producer will make sure that the team has the equipment ready and working before shooting begins.</p>
-                        </div>
+                    <section id="process">
+                        <h1> The standard AV production process</h1>
 
-                        <div class="step">
-                            <h3>Shooting</h3>
-                            <p>The equipment is checked before being taken on set. The producer, director and camera operator will then locate the camera position and angling which replicates the approved scenes as actors learn their scripts. 
-                                Once everyone is happy with the clips and filming finishes it is sent to editors. During this time the audio technician and editors may work together on finding or making audio to use in editing.</p>
-                        </div>
+                        <div class="process">
+                            <div class="step">
+                                <h3>Pre-production</h3>
+                                <p>The process first starts with pre-production, where ideas and research are made. 
+                                    As a foundation of a production, pre-production must create a storyboard and plan everything before doing any filming.
+                                    A location is scouted, a script is written and competent actors and crew are hired. The producer will make sure that the team has the equipment ready and working before shooting begins.</p>
+                            </div>
 
-                        <div class="step">
-                            <h3>Editing</h3>
-                            <p>The clips are sent to the editing suite for post-production work. Editors cut, arrange and add effects to create the intended mood and tone.
-                                Production audio is synced to picture using timecode or clap references. guides are added to the edit and the best dialogue is selected. 
+                            <div class="step">
+                                <h3>Shooting</h3>
+                                <p>The equipment is checked before being taken on set. The producer, director and camera operator will then locate the camera position and angling which replicates the approved scenes as actors learn their scripts. 
+                                    Once everyone is happy with the clips and filming finishes it is sent to editors. During this time the audio technician and editors may work together on finding or making audio to use in editing.</p>
+                            </div>
 
-                            </p>
-                        </div>
+                            <div class="step">
+                                <h3>Editing</h3>
+                                <p>The clips are sent to the editing suite for post-production work. Editors cut, arrange and add effects to create the intended mood and tone.
+                                    Production audio is synced to picture using timecode or clap references. guides are added to the edit and the best dialogue is selected. 
 
-                        <div class="step">
-                            <h3>Integration</h3>
-                            <p>This is the integration phase, where all the edited elements are combined to create the final product.</p>
-                        </div>
-
-                        <div class="step">
-                            <h3>Final Mixing and Mastering</h3>
-                            <p>This is the final phase, where the audio is refined, and the overall product is polished to meet the desired quality standards.</p>
-                        </div>
-                    </div>
-                </section>
-                
-                <section>
-                    <h2>Factors affecting the Production Process</h2>
-                    <div class="factor-container">
-                        <p>Several factors can influence the production process, including:</p>
-                        <article class="factors">
-                            <div class="factor-text">
-                                <h3>Sound</h3>
-                                <p>The quality and clarity of the audio can significantly impact the overall production value. 
-                                    Sound can manipulate the viewer's emotions and enhance the storytelling.
-                                    Crowd noise, echo, and other audio issues can detract from the viewer's experience and make it difficult to understand the dialogue or music.
-                                    however it can also ne used tp create depth
                                 </p>
                             </div>
-                            <img class="factor-img" src="lib/Images/Director.webp" alt="Sound factor">
-                        </article>
 
-                        <article class="factors">
-                            <div class="factor-text">
-                                <h3>Lighting</h3>
-                                <p>Sets the tone and mood. Too much light/not enough makes it difficult for viewers and players to see.
-                                </p>
+                            <div class="step">
+                                <h3>Integration</h3>
+                                <p>This is the integration phase, where all the edited elements are combined to create the final product.</p>
                             </div>
-                            <img class="factor-img" src="lib/Images/Director.webp" alt="Lighting factor">
-                        </article>
 
-                        <article class="factors">
-                            <div class="factor-text">
-                                <h3>Graphics design</h3>
-                                <p>Mainly for streaming, graphics design relays what the audience sees..</p>
+                            <div class="step">
+                                <h3>Final Mixing and Mastering</h3>
+                                <p>This is the final phase, where the audio is refined, and the overall product is polished to meet the desired quality standards.</p>
                             </div>
-                            <img class="factor-img" src="lib/Images/Director.webp" alt="Graphics factor">
-                        </article>
+                        </div>
+                    </section>
 
-                        <article class="factors">
-                            <div class="factor-text">
-                                <h3>Stage Design</h3>
-                                <p>This is what the audience will see on stage.</p>
-                            </div>
-                            <img class="factor-img" src="lib/Images/Director.webp" alt="Stage Design factor">
-                        </article>
-                    </div>
+                    <section id="roles">
+                        <h2>Roles</h2>
+                        <h3> Management</h3>
+                        <div class="role-cards">
+                            <figure class="role">
+                                <figcaption>
+                                    <picture class="pic">
+                                        <source srcset="lib/Images/Director.webp" type="image/webp">
+                                        <img src="lib/Images/Director.png" alt="Director">
+                                    </picture>
+                                    <h4>Director</h4>
+                                     <p>The director oversees the creative aspects of the production; 
+                                        they create ideas and decides how it could be made with a final say in everything 
+                                    </p>
+                                </figcaption>
+                            </figure>
+
+                            <figure class="role">
+                                <figcaption>
+                                    <picture class="pic">
+                                        <source srcset="lib/Images/Director.webp" type="image/webp">
+                                        <img src="lib/Images/Producer.png" alt="Producer">
+                                    </picture>
+                                    <h4>Producer</h4>
+                                    <p>The producer manages the financial and business aspect of a project, coordinating everything and plans the event.
+                                        this includes where, when, how something occurs and if it's feasible with resources. 
+                                    </p>
+                                </figcaption>
+                            </figure>
+                            <figure class="role">
+                                <figcaption>
+                                    <picture class="pic">
+                                        <source srcset="lib/Images/TechDir.png" type="image/webp">
+                                        <img src="lib/Images/TechDir.png" alt="Technical Director">
+                                    </picture>
+                                    <h4>Technical Director</h4>
+                                    <p>Responsible for overseeing the technical aspects of the production, ensuring that all equipment is functioning correctly and that the technical standards are met.</p>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <h3> Technical</h3>
+                        <div class="role-cards">
+                            <figure class="role">
+                                <figcaption>
+                                    <picture class="pic">
+                                        <source srcset="lib/Images/Editor.png" type="image/webp">
+                                        <img src="lib/Images/Editor.png" alt="Editor">
+                                    </picture>
+                                    <h4>Editor</h4>
+                                    <p>Responsible for editing the footage, ensuring the final product meets the desired quality standards.</p>
+                                </figcaption>
+                            </figure>
+
+                            <figure class="role">
+                                <figcaption>
+                                    <picture class="pic">
+                                        <source srcset="lib/Images/Director.webp" type="image/webp">
+                                        <img src="lib/Images/Director.png" alt="Director">
+                                    </picture>
+                                    <h4>Camera operator</h4>
+                                    <p>Camera operator holds the camera and place it according to director’s instructions. 
+                                    They will occasionally change camera settings such as zoom and saturation to fit the mood before recording and photographing.
+                                    </p>
+                                </figcaption>
+                            </figure>
+
+                            <figure class="role">
+                                <figcaption>
+                                    <picture class="pic">
+                                        <source srcset="lib/Images/SoundEngineer.png" type="image/webp">
+                                        <img src="lib/Images/SoundEngineer.png" alt="Sound engineer">
+                                    </picture>
+                                    <h4>Sound engineer</h4>
+                                    <p>Sound engineer captures, mixes and manipulate audio. They will use tools to help produce a recording
+                                        or live performance by balancing and adjusting captured audio
+                                    </p>
+                                </figcaption>
+                            </figure>
+                        </div>
+                        
+                        <h3> Support</h3>
+                        <div class="role-cards">
+                            <figure class="role">
+                                <figcaption>
+                                    <picture class="pic">
+                                        <source srcset="lib/Images/Makeup.webp" type="image/webp">
+                                        <img src="lib/Images/Makeup.png" alt="Makeup Artist">
+                                    </picture>
+                                    <h4>Makeup Artist</h4>
+                                    <p>Only needed for live events, they are responsible for applying makeup to actors so they look their best on camera.</p>
+                                </figcaption>
+                            </figure>
+
+                            <figure class="role">
+                                <figcaption>
+                                    <picture class="pic">
+                                        <source srcset="lib/Images/Crew.png" type="image/webp">
+                                        <img src="lib/Images/Crew.png" alt="maintenance crew">
+                                    </picture>
+                                    <h4>Maintenance Crew</h4>
+                                    <p> A maintenance crew handles the setup, upkeep, and strike of AV equipment. 
+                                        They unload and rig trusses, speakers, and other fixtures, 
+                                        monitor and troubleshoot audio, video, and power systems throughout the event,
+                                        and manage the controlled breakdown and reload at strike.
+                                    </p>
+                                </figcaption>
+                            </figure>
+
+                            <figure class="role">
+                                <figcaption>
+                                    <picture class="pic">
+                                        <source srcset="lib/Images/Grip.png" type="image/webp">
+                                        <img src="lib/Images/Grip.png" alt="Grip">
+                                    </picture>
+                                    <h4>grip</h4>
+                                    <p>Grips build and maintain all equipment that support cameras. 
+                                        This can include tripods, boom mics, cranes and static rigs. 
+                                        They assemble equipment according to specification and camera movement is seamless as possible
+                                    </p>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </section>
+
+                    <section id="factors">
+                        <h2>Factors affecting the Production Process</h2>
+                        <div class="factor-container">
+                            <p>Several factors can influence the production process, including:</p>
+                            <article class="factors">
+                                <div class="factor-text">
+                                    <h3>Sound</h3>
+                                    <p>The quality and clarity of the audio can significantly impact the overall production value. 
+                                        Sound can manipulate the viewer's emotions and enhance the storytelling.
+                                        Crowd noise, echo, and other audio issues can detract from the viewer's experience and make it difficult to understand the dialogue or music.
+                                        however it can also be used to create depth
+                                    </p>
+                                </div>
+                                <img class="factor-img" src="lib/Images/Director.webp" alt="Sound factor">
+                            </article>
+
+                            <article class="factors">
+                                <div class="factor-text">
+                                    <h3>Lighting</h3>
+                                    <p>Sets the tone and mood. 
+                                        Too much light/not enough makes it difficult for viewers and players to see.
+                                    </p>
+                                </div>
+                                <img class="factor-img" src="lib/Images/Director.webp" alt="Lighting factor">
+                            </article>
+
+                            <article class="factors">
+                                <div class="factor-text">
+                                    <h3>Graphics design</h3>
+                                    <p>Mainly for streaming, graphics design relays what the audience sees..</p>
+                                </div>
+                                <img class="factor-img" src="lib/Images/Director.webp" alt="Graphics factor">
+                            </article>
+
+                            <article class="factors">
+                                <div class="factor-text">
+                                    <h3>Stage Design</h3>
+                                    <p>This is what the audience will see on stage.</p>
+                                </div>
+                                <img class="factor-img" src="lib/Images/Director.webp" alt="Stage Design factor">
+                            </article>
+                        </div>
+                    </section>
                 </section>
-            </section>
 
-            <section class="custom-process">
-                <section class="brief-overview">
-                    <h2> The brief overview</h2>
+                <section class="custom-process">
+                    <!--lO2-->
+                    <h1 id='sec2'>How it was applied to Grmfest</h1>
+                    <section id="#brief" class="brief-overview">
+                        <h2>The brief overview</h2>
+                        <p>Grimfest is a horror-themed event hosted by KE6 Vanguard and COVN. 
+                            it hopes to
+                            <ol type="a">
+                                <li>Raise the profile of horror-themed events</li>
+                                <li>Create interest and hype for grimfest </li>
+                            </ol>
+                            This will be through a video compilation and an online recourse detailing the AV strategy.
+                            As KE6 and COVN are college and Universities the demographic should be aimed between 16 to 24 yrs old.
+                            
+                        </p>
+                    </section>
+
+                    <section class="Planning">
+                        <h2>Planning the video</h2>
+                        <p>before having an idea of what to make I must make sure I have the necessary software </p>
+                        <p>Equipment and software used throughout process:</p>
+                        <ul>
+                            <li>Laptop/desktop</li>
+                            <li>Phone</li>
+                            <li>streamlabs</li>
+                            <li>clipchamp</li>
+                            <li>VS code</li>
+                            <li>canva</li>
+                            <li>wireframe</li>
+                        </ul>
+                        <p>The event for this brief will be promoted using a website, therefore, a trailer or announcement video is best fitting</p>
+
+                        <!--Storyboard-->
+                        <h3>creating the storyboard</h3>
+                        <p>I decided to create a game announcement video which would showcase the following games: 
+                            Phasmophobia, Left 4 dead 2, Dead by daylight, shift at midnight and Hunt: Showdown 1896</p>
+                        <img src="lib/Images/storyboard.png" alt="storyboard">
+                        <p>I had aimed to promote at least 3 of those games as showed in the storyboard.</p>
+                        
+                        <h3>Risk Assessment</h3>
+                        <p> Despite mostly being digital footage, a risk assessment is still necessary.
+                            The Major risk the video faces is strobe effect in the opening scenes.
+                            to ensure it is not overbearing it should stay under 3 flashes per seconds
+                            Another risk is the use of copyrighted material, to avoid this I will use royalty free music and sound effects. 
+                            To also stay in line with fair use, game footage should stay under 1 minute
+                        </p>
+
+                        <p>
+
+                        </p>
+                    </section>
+
+                    <section class="website">
+                        <h2>Designing the website</h2>
+                        <img src="lib/Images/wireframeExample.png">
+                        <p>I first created a wireframe to plan the layout of the website. 
+                            This helped me visualize the potential structure and flow of the site before diving into the actual design and development process.
+                            The image above was designed for process.html to display the roles.
+                        </p>
+
+                        <p>After creating the wireframe, I then proceeded to design the website using HTML and CSS. 
+                            I first created the file structure before copying the html from a previous project and modified it to fit the new design. 
+                        </p>
+                        <img src = "lib/Images/folder.png">
+                    </section>
                 </section>
-            </section>
-
-            <div class="eye-box">
-                <div class="eye">
-                    <div class="pupil"></div>
-                </div>
-            </div>
-        </main>
-        <footer class="footer">
-        </footer>
+            </main>
+            
+            <footer class="footer">
+            </footer>
+        </div>
     </body>
-</html>
+</html>    
